@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AI Assistant — a clean, simple AI chat website." />
+  <title>AI Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">✦</span><span>AI Assistant</span></div>
+      <button id="new-chat" class="new-chat">＋ New chat</button>
+      <div class="side-note">
+        <span class="status-dot"></span>
+        <span id="connection-label">Checking AI connection…</span>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="avatar">AI</div>
+        <div><strong>AI Assistant</strong><small>Your helpful companion</small></div>
+      </div>
+    </aside>
+
+    <section class="chat-area">
+      <header class="topbar">
+        <div class="mobile-brand">✦ AI Assistant</div>
+        <span class="model-label">AI CHAT</span>
+      </header>
+
+      <div id="conversation" class="conversation" aria-live="polite">
+        <section id="welcome" class="welcome">
+          <div class="welcome-icon">✦</div>
+          <p class="eyebrow">YOUR PERSONAL AI</p>
+          <h1>What can I help<br><span>you with today?</span></h1>
+          <p class="welcome-copy">Ask a question, explore an idea, or get help with a task.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explain a difficult topic in simple words."><span>✧</span> Explain something</button>
+            <button class="suggestion" data-prompt="Help me brainstorm a creative project."><span>↗</span> Brainstorm ideas</button>
+            <button class="suggestion" data-prompt="Help me write a clear and friendly email."><span>✎</span> Help me write</button>
+            <button class="suggestion" data-prompt="Give me a short interesting fact and explain it."><span>◎</span> Learn something new</button>
+          </div>
+        </section>
+      </div>
+
+      <form id="chat-form" class="composer">
+        <textarea id="message-input" rows="1" placeholder="Message AI Assistant…" aria-label="Your message" required></textarea>
+        <button id="send-button" class="send-button" type="submit" aria-label="Send message">↑</button>
+        <div class="composer-hint">Enter to send · Shift + Enter for a new line</div>
+      </form>
+      <footer class="footer">AI can make mistakes. Check important information.</footer>
+    </section>
+  </main>
+</body>
+</html>
